@@ -10,17 +10,17 @@ import java.util.ArrayList;
  *
  * @author jhudi
  */
-public class Tabajadores_Controlador {
+public class Trabajador_Controlador {
     
-    ArrayList<Trabajadores_SA> rda = new ArrayList();
-    public void AgregarTrabajadores (Trabajadores_SA Regist_T){
-        rda.add(Regist_T);
+    ArrayList<Trabajadores_SA> tsa = new ArrayList();
+    public void AgregarTrabajador(Trabajadores_SA Regist_T){
+        tsa.add(Regist_T);
     }
     public void Listar_T(){
-        for(int i=0 ; i<rda.size(); i++){
-            rda.get(i).VerDatosSA();
+        for(int i=0 ; i<tsa.size(); i++){
+            tsa.get(i).VerDatosSA();
         }
-        
     }
+    
     
 }

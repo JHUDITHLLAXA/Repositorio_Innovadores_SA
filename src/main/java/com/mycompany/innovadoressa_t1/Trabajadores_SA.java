@@ -23,12 +23,16 @@ public class Trabajadores_SA {
         this.nombre_completo = nombre_completo;
     }
 
-    public String getTipo_documento() {
+    public String getTipo_documento() { 
         return tipo_documento;
+        
     }
-
+  
+   
     public void setTipo_documento(String tipo_documento) {
-        this.tipo_documento = tipo_documento;
+        
+        this.tipo_documento = tipo_documento.toUpperCase();
+        System.out.println("Tipo de documento guardado: "+this.tipo_documento);
     }
 
     public String getNumero_doc() {
@@ -36,6 +40,16 @@ public class Trabajadores_SA {
     }
 
     public void setNumero_doc(String numero_doc) {
+        this.numero_doc=null;
+        System.out.println("El tipo de documento que ingresaste es: "+tipo_documento+" , con la longitud de : " +numero_doc.length()+" digitos ");
+        if(tipo_documento.equals("DNI")&&numero_doc.length()!=8){
+        System.out.println("El DNI debe tener solo 8 digitos");
+        return;
+        }
+        if(tipo_documento.equals("RESIDENCIA TEMPORAL")&& numero_doc.length()!=11 ){
+            System.out.println("El numero de residencia temporal debe tener 11 digitos");
+            return;
+        }
         this.numero_doc = numero_doc;
     }
     
